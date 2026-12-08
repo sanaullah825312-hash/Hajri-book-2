@@ -1,0 +1,30 @@
+
+{
+  "project_info": {
+    "project_number": "24972877610",
+    "project_id": "hajri-book-eef7e",
+    "storage_bucket": "hajri-book-eef7e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24972877610:android:0fe9036a08a05a60cc4853",
+        "android_client_info": {
+          "package_name": "com.hajri.book"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlu4oacNVwv6gG-r5QfF2mNBvguPGqj5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
